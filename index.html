@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>AETHERIS | SUPREME INTELLIGENCE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="matrix"></canvas>
+
+    <div id="status-bar">
+        <div class="stat"><span id="lbl-ip">NODE_IP</span>: <span id="user-ip">SEARCHING...</span></div>
+        <div class="stat"><span id="lbl-loc">LOCATION</span>: <span id="user-geo">GLOBAL_UPLINK</span></div>
+        <div class="stat">AI_UPLINK: <span id="ai-status" style="color:#00faff">STABLE</span></div>
+    </div>
+
+    <div class="master-layout">
+        <div id="terminal-pane">
+            <div id="logs-view"></div>
+            <div class="term-input">SYSTEM@AETHERIS_CORE:~$ <span class="blink">_</span></div>
+        </div>
+
+        <div id="ai-pane">
+            <div class="ai-header">
+                <h3 id="ai-title">GEMINI ANALYTICAL CORE</h3>
+                <p id="ai-subtitle">Ready for deep data verification...</p>
+            </div>
+            <div id="chat-display"></div>
+            <div class="ai-controls">
+                <textarea id="ai-query" placeholder="Xabarni kiriting..."></textarea>
+                <button id="ai-send">SCAN</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
